@@ -185,5 +185,20 @@ QBANK.push(
       ["De vraag „wat raakt je, waar lig je wakker van?” past volgens de docent bij de grondhouding van de sociaal werker.", true, "Daarom stellen meerdere docenten die vraag."],
       ["Volgens de docent zijn er maar weinig mensen die kunnen ondernemen.", false, "„Er zit in iedereen een (kleine) ondernemer.”"]
     ],
-    explain: "Uit de les (HC 07A, ±02:01–46:08).", page: "../les/les7.html#s2" }
+    explain: "Uit de les (HC 07A, ±02:01–46:08).", page: "../les/les7.html#s2" },
+  { id: "l7-f01", ch: "7", source: "extra", concept: "ogsm", type: "match",
+    q: "Uit het OGSM-voorbeeld van een zorgorganisatie: in welke kolom hoort elk element?",
+    pairs: [
+      ["Binnen vijf jaar is de cliënt zelf regisseur van de eigen zorg, doordat we hem faciliteren en samenwerken met zorgpartijen.", "Ambitie"],
+      ["Tevredenheid van cliënten hoger dan 8,5; 3 samenwerkingen met ketenpartners.", "Doelstellingen"],
+      ["Flexibeler zorg leveren door zorgtechnologie in te zetten.", "Strategische keuze"],
+      ["Meer dan 50% van de cliënten gebruikt zorgtechnologie; 6 pilots.", "Indicatoren"],
+      ["Een innovatiemanager aanstellen om het innovatieproces te structureren.", "Acties"]
+    ],
+    explain: "De ambitie is kwalitatief (één zin, horizon, wat en hoe); doelstellingen zijn kwantitatief voor de hele ambitie; een strategische keuze is de route (‘wat … door …’); indicatoren meten per keuze; acties zijn wat je concreet doet (met eigenaar en timing in het sjabloon). Bron: OGSM voorbeelden (cursusdocument); OOI 7, slides 40–53.", page: "../les/les7.html#ogsm-voorbeeld" },
+  { id: "l7-f02", ch: "7", source: "extra", concept: "ogsm", type: "open", weight: 3,
+    q: "Werk een mini-OGSM uit voor een sociaal-werkinitiatief naar keuze (1 ambitie, 2 doelstellingen, 1 strategische keuze met 1 indicator en 2 acties). Waar let je op bij elke kolom?",
+    model: "Vb. buurtwerking tegen eenzaamheid bij ouderen in wijk X. <b>Ambitie</b> (kwalitatief, één zin): ‘Binnen drie jaar voelt geen enkele oudere in wijk X zich vergeten, doordat buren en organisaties samen een warm netwerk vormen.’ <b>Doelstellingen</b> (kwantitatief, streefwaarde + eenheid): 150 ouderen bereikt; 60% van de deelnemers scoort lager op een eenzaamheidsschaal na één jaar. <b>Strategische keuze</b> (route, ‘wat door hoe’, ook wat je niet doet): ouderen bereiken via buren-ambassadeurs in plaats van via grote evenementen. <b>Indicator</b>: aantal actieve buren-ambassadeurs (streefwaarde 30). <b>Acties</b> (concreet, met eigenaar en timing): wervingscampagne in de buurtkrant (opbouwwerker, maart); vorming voor ambassadeurs (vrijwilligerscoördinator, april). Let op: alles binnen je cirkel van controle/invloed, alleen het essentiële, acties haalbaar binnen één cyclus.",
+    points: ["Ambitie kwalitatief, één zin, wat + hoe", "Doelstellingen meetbaar (streefwaarde, eenheid)", "Strategische keuze = route, echte keuze", "Indicator per keuze, kwantitatief", "Acties concreet met eigenaar en timing", "Binnen cirkel van invloed"],
+    explain: "Bron: OOI 7, slides 40–53; OGSM-sjabloon en OGSM voorbeelden (cursusdocumenten). Het voorbeeld is zelf bedacht.", page: "../les/les7.html#ogsm-voorbeeld" }
 );

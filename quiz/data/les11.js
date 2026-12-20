@@ -228,5 +228,24 @@ QBANK.push(
     q: "Wat is het UBO-register en waarom bestaat het, volgens de uitleg in de les?",
     model: "Het UBO-register is een lijst (overheidswebsite) van de <b>Ultimate Beneficial Owners</b>, de uiteindelijke begunstigden van vennootschappen, vzw’s en stichtingen; als bestuurder van een vzw sta je er zelf in. Het bestaat omdat een vzw (rechtspersoon) zelf bestuurder kan zijn van een andere vzw: met zulke constructies kan je commerciële of illegale activiteiten verstoppen. Het register moet <b>witwassen en de financiering van illegale praktijken/terrorisme</b> tegengaan (Europese wetgeving, sinds 2018). Bij de oprichting moet de vzw erin; jaarlijks bevestigen. De fiscus kan er opzoeken en banken kunnen nagaan of een vzw te vertrouwen is.",
     points: ["register van uiteindelijke begunstigden (bestuurders e.a.)", "constructies kunnen activiteiten verstoppen", "tegen witwassen en terrorismefinanciering; Europees, sinds 2018", "registreren bij oprichting, jaarlijks bevestigen"],
-    explain: "Uit de les (HC 11B, ±32:56–36:49); OOI 11, slides 38–42. De constructies zelf moet je volgens de docent niet kennen.", page: "../les/les11.html#s6" }
+    explain: "Uit de les (HC 11B, ±32:56–36:49); OOI 11, slides 38–42. De constructies zelf moet je volgens de docent niet kennen.", page: "../les/les11.html#s6" },
+
+  { id: "l11-f01", ch: "11", source: "extra", concept: "organen-overzicht", type: "tfset",
+    q: "Beoordeel elke stelling over de organen van een vzw (overzicht slides 35–36) als juist of fout.",
+    statements: [
+      ["Algemene vergadering en bestuursorgaan zijn de enige verplichte organen.", true, "Toegetreden leden, dagelijks bestuur, vertegenwoordiger en commissaris zijn niet verplicht, wel mogelijk via de statuten."],
+      ["De AV controleert het bestuursorgaan o.a. door begroting en jaarrekening goed te keuren en kwijting te geven.", true, "Zo staat het op slide 36."],
+      ["Een rechtspersoon kan geen bestuurder van een vzw zijn.", false, "Dat kan wel, maar dan moet er een vaste vertegenwoordiger aangeduid worden."],
+      ["Een niet-bestuurder kan via de statuten een algemene vertegenwoordigingsbevoegdheid krijgen.", false, "Nieuw: geen algemene vertegenwoordiging meer door niet-bestuurders; de vertegenwoordigingsclausule voor niet-bestuurders is doorgestreept."],
+      ["Een dagelijks bestuur is vooral nuttig als het bestuursorgaan groot is of de bestuurders geografisch verspreid wonen.", true, "Het beslist over minder belangrijke of hoogdringende zaken."],
+      ["Een commissaris is voor elke vzw verplicht.", false, "Enkel bij de ‘grote’ vzw’s; andere vzw’s kunnen er vrijwillig voor kiezen of bv. verificateurs aanstellen."]
+    ],
+    explain: "Bron: OOI 11, slides 35–36 (figuur, overzicht van verenigingsinfo.be).", page: "../les/les11.html#s4" },
+
+  { id: "l11-f02", ch: "11", source: "extra", concept: "leden-schema", type: "open", weight: 2,
+    q: "Slide 33 toont de groepen in een vzw als overlappende cirkels (gewone leden, effectieve leden, toegetreden leden, bestuur, dagelijks bestuur, vertegenwoordiging). Leg uit wat het schema duidelijk maakt. Is een bestuurder altijd lid? Is een lid altijd bestuurder?",
+    model: "Het belangrijkste is het verschil tussen <b>effectieve leden</b> (de structuur = de AV, met stemrecht) en <b>gewone leden</b> (gebruikers van de diensten, meestal de grootste groep). De cirkels overlappen maar vallen niet samen: effectieve leden kunnen ook externen zijn; het <b>bestuur</b> overlapt deels met de effectieve leden en steekt erbuiten, dus een bestuurder is <b>niet altijd lid</b> en een lid is <b>niet altijd bestuurder</b>. Dagelijks bestuur en vertegenwoordiging zijn kleinere groepen (leden en/of externen). <b>Toegetreden leden</b> staan buiten de AV: een band met de vzw, maar geen stemrecht.",
+    points: ["effectief lid = AV = stemrecht; gewoon lid = gebruiker", "bestuurder niet altijd lid, lid niet altijd bestuurder", "dagelijks bestuur/vertegenwoordiging: leden en/of externen", "toegetreden leden: buiten de AV, geen stemrecht"],
+    example: "Zwemclub: 3 bestuurders, 6 in de AV, 200 gewone leden die zwemmen.",
+    explain: "Bron: OOI 11, slide 33 (figuur + notities); les HC 11B, ±17:43–25:00.", page: "../les/les11.html#s5" }
 );

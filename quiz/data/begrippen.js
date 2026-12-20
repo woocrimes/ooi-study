@@ -199,5 +199,30 @@ QBANK.push(
   { id: "b-m8", ch: "begrip", source: "extra", concept: "match-netwerk-innovatie", type: "match",
     q: "Koppel elk begrip aan de juiste omschrijving.",
     pairs: [["Organisatienetwerk", "soevereine organisaties delen middelen voor een gezamenlijke outcome"], ["Netwerkorganisatie", "één organisatie die een netwerk organiseert en leden heeft (bv. 11.11.11)"], ["Institutionele drempel", "structurele belemmering in de toegang tot sociale grondrechten"], ["Sociale innovatie", "sociale behoeften beter vervullen dan met bestaande oplossingen"], ["Uitvinding", "nieuw idee of prototype, nog zonder waardecreatie in de praktijk"]],
-    explain: "Bron: OOI 9, slides 47, 60; Gastcollege, p. 17; OOI 12, slides 11, 17.", page: "../begrippen.html#b-netwerken" }
+    explain: "Bron: OOI 9, slides 47, 60; Gastcollege, p. 17; OOI 12, slides 11, 17.", page: "../begrippen.html#b-netwerken" },
+
+  /* extra: van de slide */
+  { id: "b-f01", ch: "begrip", source: "extra", concept: "creatiespanning", type: "mc",
+    q: "Wat is creatiespanning?",
+    options: ["De spanning tussen werknemers- en werkgeversdelegatie in de ondernemingsraad.", "De spanning tussen het ideaal van missie en visie en de actuele werkelijkheid, die door thema’s te benoemen en te bewerken de motor van organisatieontwikkeling wordt.", "De stress die ontstaat wanneer een organisatie te snel innoveert.", "Het verschil tussen bedoelde en gerealiseerde strategie."],
+    answer: 1,
+    explain: "Verwant begrip, niet op de officiële lijst. Bron: OOI 3-4, slide 43; OOI 5, slide 24 (figuur).", page: "../begrippen.html#b-creatiespanning" },
+  { id: "b-f02", ch: "begrip", source: "extra", concept: "mintzberg-gerealiseerd", type: "mc",
+    q: "Volgens de strategiefiguur (Mintzberg) bestaat de gerealiseerde strategie uit …",
+    options: ["de bedoelde strategie + de niet-gerealiseerde strategie", "de doelbewuste (deliberate) strategie + de emergente strategieën", "de niet-gerealiseerde strategie + de emergente strategieën", "enkel de bedoelde strategie, als ze goed gepland is"],
+    answer: 1,
+    explain: "Het deel van de bedoelde strategie dat afvalt is niet-gerealiseerd; wat overblijft (deliberate) plus wat onderweg ontstaat (emergent) = gerealiseerd. Bron: OOI 3-4, slide 62 (figuur).", page: "../begrippen.html#b-identiteit" },
+  { id: "b-f03", ch: "begrip", source: "extra", concept: "spectrum-sociale-onderneming", type: "order",
+    q: "Zet het spectrum van de Sociale Innovatiefabriek in volgorde, van impact first naar profit first.",
+    items: ["Zuivere non-profit", "Non-profit met businessactiviteiten", "Sociale onderneming", "Bedrijf met MVO-strategie", "Bedrijf met liefdadigheid", "Zuivere profit"],
+    explain: "Bron: OOI 12, slide 19 (figuur).", page: "../begrippen.html#b-sociale-onderneming" },
+  { id: "b-f04", ch: "begrip", source: "extra", concept: "organen-commissaris-vertegenwoordiging", type: "tfset",
+    q: "Organen van een vzw (OOI 11, slides 35–36). Beoordeel elke stelling als juist of fout.",
+    statements: [
+      ["Elke vzw moet een commissaris (bedrijfsrevisor) aanstellen.", false, "Enkel verplicht bij ‘grote’ vzw’s; andere kunnen vrijwillig kiezen of verificateurs aanstellen."],
+      ["De vertegenwoordiging kan beperkt worden, bv. tot twee handtekeningen.", true, "Op het niveau van het bestuursorgaan."],
+      ["Een niet-bestuurder kan nog een algemene vertegenwoordigingsbevoegdheid krijgen.", false, "Nieuw: geen algemene vertegenwoordiging meer door niet-bestuurders."],
+      ["Een rechtspersoon kan bestuurder zijn, mits een vaste vertegenwoordiger.", true, "Slide 36."]
+    ],
+    explain: "Bron: OOI 11, slides 35–36 (figuur).", page: "../begrippen.html#b-organen-vzw" }
 );

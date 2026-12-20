@@ -201,5 +201,22 @@ QBANK.push(
     q: "Welke soorten subsidielijnen noemde de docent bij een Vlaams departement? (meerdere antwoorden mogelijk)",
     options: ["Projectsubsidies", "Experimentele subsidies", "Structurele subsidies (vaste werking)", "Winstsubsidies voor bestuurders", "Persoonlijke subsidies voor vrijwilligers"],
     answer: [0, 1, 2],
-    explain: "Elk departement heeft subsidielijnen met jaarlijkse deadlines: project-, experimentele en structurele subsidies. Uit de les (HC 12B, ±05:01).", page: "../les/les12.html#subsidies" }
+    explain: "Elk departement heeft subsidielijnen met jaarlijkse deadlines: project-, experimentele en structurele subsidies. Uit de les (HC 12B, ±05:01).", page: "../les/les12.html#subsidies" },
+
+  { id: "l12-f01", ch: "12", source: "extra", concept: "spectrum-impact-profit", type: "order",
+    q: "Zet deze organisatievormen in de volgorde van het spectrum op slide 19, van <b>impact first</b> naar <b>profit first</b>.",
+    items: ["Zuivere non-profit", "Non-profit met businessactiviteiten", "Sociale onderneming", "Bedrijf met MVO-strategie", "Bedrijf met liefdadigheid", "Zuivere profit"],
+    explain: "Bron: OOI 12, slide 19 (figuur, Sociale Innovatiefabriek). Sociale innovatie kan vertrekken vanuit de impact of vanuit het verdienmodel.", page: "../les/les12.html#s5" },
+
+  { id: "l12-f02", ch: "12", source: "extra", concept: "movisie-samenwerkingspartijen", type: "match",
+    q: "Koppel elke samenwerkingspartij aan haar bijdrage aan sociale innovatie (Movisie, ‘Wat werkt bij sociale innovatie’).",
+    pairs: [["Overheid", "Sociale innovaties inkopen en ruimte geven in wet- en regelgeving"], ["Bedrijfsleven", "Investeren en maatschappelijk verantwoord ondernemen"], ["Sociaal werk", "Sociale vraagstukken formuleren en agenderen, profijtgroepen betrekken"], ["Burgerinitiatieven", "Kansen, knelpunten en leemten opsporen; praktijkgericht pionieren"], ["Kennisinstituten", "Onderzoek naar werkzame elementen; kennis duiden en samenbrengen"]],
+    explain: "Bron: OOI 12, slide 23 (figuur, Movisie).", page: "../les/les12.html#movisie" },
+
+  { id: "l12-f03", ch: "12", source: "extra", concept: "movisie-ecosysteem", type: "open", weight: 2,
+    q: "Hoe omschrijft Movisie sociale innovatie, en in welke omgeving gedijt ze volgens hen het best? Noem ook twee soorten hulpbronnen.",
+    model: "Sociale innovatie = het ontwikkelen van <b>nieuwe ideeën (producten, diensten) en samenwerkingsverbanden</b> om <b>complexe sociale vraagstukken</b> aan te pakken. Ze gedijt het best in een <b>krachtig sociaal ecosysteem met voldoende hulpbronnen</b>: een infrastructuur die de samenwerking tussen uiteenlopende partijen (overheid, bedrijfsleven, sociaal werk, burgers, kennisinstituten) rond een sociaal vraagstuk vergemakkelijkt. Hulpbronnen: <b>financieel</b> (subsidies, investeerders), <b>sociaal</b> (formele en informele netwerken), <b>menselijk</b> (voldoende capaciteit en kwaliteit).",
+    points: ["nieuwe ideeën én samenwerkingsverbanden voor complexe sociale vraagstukken", "krachtig sociaal ecosysteem = infrastructuur voor samenwerking tussen partijen", "hulpbronnen: financieel, sociaal, menselijk"],
+    example: "Een OCMW, een woningbouwmaatschappij, een hogeschool en buurtbewoners zoeken samen een aanpak voor energiearmoede; de stad geeft projectsubsidie en ruimte in het reglement.",
+    explain: "Bron: OOI 12, slide 23 (figuur, Movisie). De docent besprak de infografiek niet in detail; ze sluit aan bij de coalitiebouwer en de maatschappelijke vijfhoek.", page: "../les/les12.html#movisie" }
 );

@@ -229,5 +229,32 @@ QBANK.push(
     q: "Welke negatieve last draagt elk niveau (micro, meso, macro) bij een systeemfout volgens de gastspreker, en wat is de rol van de intrapreneur?",
     model: "<b>Micro</b> (waar je het probleem voelt): de cliënt voelt stress, verliest structuur, valt uit. <b>Meso</b> (team/organisatie, waar je er iets mee kan doen): het team neemt taken over, meer werk, kernactiviteiten komen in het gedrang (‘als ik een systeemfout aan het opvangen ben, zie ik misschien niet dat jij vandaag iets nodig had’). <b>Macro</b>: trage procedures door te weinig capaciteit en afstemming tussen diensten. Wie enkel op micro of meso iets doet, laat het probleem bestaan, ‘want het probleem zit in de structuur’. De <b>intrapreneur</b> werkt op mesoniveau en zorgt dat het signaal (het politiseren) naar het macroniveau gaat.",
     points: ["micro: stress, structuurverlies, uitval", "meso: team neemt taken over, kernwerk in gedrang", "macro: trage procedures, te weinig capaciteit/afstemming", "intrapreneur: meso → signaal naar macro"],
-    explain: "Uit de les (HC 10B, ±06:50–09:12).", page: "../les/gast.html#s5" }
+    explain: "Uit de les (HC 10B, ±06:50–09:12).", page: "../les/gast.html#s5" },
+  { id: "gast-f01", ch: "gast", source: "extra", concept: "handelingsstrategieen", type: "match",
+    q: "Koppel elk van de acht handelingsstrategieën van trajectbegeleiders (figuur 10) aan de juiste betekenis.",
+    pairs: [
+      ["Verzachten", "Emotionele ondersteuning bieden"],
+      ["Copen", "Helpen omgaan met langdurige onzekerheid"],
+      ["Harm reduction", "Schade beperken waar oplossen niet lukt"],
+      ["Aanpakken", "Zelf actief stappen zetten"],
+      ["Kaderen", "Situaties begrijpelijk maken voor de cliënt"],
+      ["Perspectief geven", "Tonen dat een impasse tijdelijk is"],
+      ["Benoemen", "Structurele tekorten expliciet maken"],
+      ["Confronteren", "Instanties of collega’s aanspreken"]
+    ],
+    explain: "Bron: Gastcollege systeemfouten, p. 32 (figuur 10: typologie van acht handelingsstrategieën). De gastspreker: ‘alles wat je doet is terug te brengen naar een van deze acht’ (HC 10B, ±23:35).", page: "../les/gast.html#s8" },
+  { id: "gast-f02", ch: "gast", source: "extra", concept: "institutionele-drempels", type: "multi",
+    q: "Welke van de volgende zijn vormen van institutionele drempels volgens figuur 9 (slide 18)? (meerdere antwoorden mogelijk)",
+    options: ["Lange doorlooptijden", "Gebrek aan motivatie bij de cliënt", "Beperkte informatiedoorstroming tussen organisaties", "Een medewerker die een brief naar het verkeerde adres stuurt", "Beperkte beleidsruimte om maatwerk toe te passen", "Verschillen in werkwijzen tussen instellingen", "Onduidelijke regelgeving", "Complexe administratieve procedures"],
+    answer: [0, 2, 4, 5, 6, 7],
+    explain: "De zes vormen: complexe administratieve procedures, onduidelijke regelgeving, lange doorlooptijden, beperkte informatiedoorstroming tussen organisaties, verschillen in werkwijzen tussen instellingen, beperkte beleidsruimte om maatwerk toe te passen. Motivatie van de cliënt is geen structurele drempel (verlies van motivatie is eerder een gevolg, zie figuur 11); een brief naar een verkeerd adres is een individuele fout. Bron: Gastcollege systeemfouten, p. 18 (figuur 9).", page: "../les/gast.html#vormen" },
+  { id: "gast-f03", ch: "gast", source: "extra", concept: "keten-van-drempels", type: "order",
+    q: "Zet de schakels van ‘de keten van drempels’ (figuur 11) in de juiste volgorde.",
+    items: ["Systeemfalen (institutionele drempel)", "Aanpassing door de begeleider (extra, vaak informele acties)", "Impact op de cliënt (stress, onzekerheid, uitval)", "Impact op de organisatie (werkdruk, rolvervaging)"],
+    explain: "Figuur 11 ‘van systeem naar impact’: de kern van het probleem – en dus ook van de oplossing – ligt op systeemniveau: niet méér veerkracht van professionals, maar betere afstemming en structurele samenwerking tussen instellingen. Bron: Gastcollege systeemfouten, p. 27 (figuur 11).", page: "../les/gast.html#keten" },
+  { id: "gast-f04", ch: "gast", source: "extra", concept: "keten-van-drempels", type: "open", weight: 2,
+    q: "Waar ligt volgens figuur 11 de kern van het probleem bij institutionele drempels, en waarom is ‘meer veerkracht van professionals’ geen oplossing?",
+    model: "De kern van het probleem – en dus ook van de oplossing – ligt op <b>systeemniveau</b>. Begeleiders vangen drempels op met extra, vaak informele acties buiten hun mandaat (creatief handelen, netwerken, escaleren, kaderen en signaleren); dat leidt tot <b>werkdruk, rolvervaging</b> en spanning in het team, terwijl de drempel blijft bestaan en de cliënt toch stress, onzekerheid en risico op uitval ervaart. Meer veerkracht van professionals houdt het systeem net in stand (vgl. de paradox van het opvangen). Nodig is <b>betere afstemming en structurele samenwerking tussen instellingen</b>.",
+    points: ["Kern op systeemniveau", "Begeleiders vangen op buiten mandaat → werkdruk, rolvervaging", "Drempel blijft, cliënt lijdt toch", "Oplossing: afstemming en structurele samenwerking tussen instellingen"],
+    explain: "Bron: Gastcollege systeemfouten, p. 27 (figuur 11) en p. 29 (paradox).", page: "../les/gast.html#keten" }
 );

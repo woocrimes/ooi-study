@@ -3,23 +3,23 @@ QBANK.push(
   /* 1 Golden circle */
   { id: "k-01", ch: "kader", source: "extra", concept: "golden-circle-volgorde", type: "order",
     q: "Zet de cirkels van de Golden Circle in de volgorde waarin inspirerende organisaties communiceren (start with why).",
-    items: ["Why – waarom bestaan we?", "How – hoe doen we het?", "What – wat doen/bieden we?"],
-    explain: "Van binnen naar buiten: why → how → what. De meeste organisaties communiceren omgekeerd. Bron: OOI 3-4, slide 23 (+ notities).", page: "../kaders.html#k-golden-circle" },
+    items: ["Why – waarom doe je wat je doet? (missie)", "How – hoe doe je het? (sterkten, wat je onderscheidt)", "What – wat doe je? (producten/diensten)"],
+    explain: "Van binnen naar buiten: why → how → what. De meeste organisaties communiceren omgekeerd. Bron: OOI 3-4, slide 23 (figuur + notities).", page: "../kaders.html#k-golden-circle" },
   { id: "k-02", ch: "kader", source: "extra", concept: "golden-circle-stellingen", type: "tfset", weight: 5,
     q: "In de les kwam het concept ‘Golden Circle’ aan bod. Beoordeel elke stelling als juist of fout.",
     statements: [
       ["Het ‘why’ verandert afhankelijk van de markt.", false, "Het why is de stabiele kern/bestaansreden; het what kan wel wijzigen."],
       ["De golden circle helpt organisaties om focus te houden bij strategische keuzes.", true, "Keuzes toetsen aan het waarom."],
-      ["Een sterke visie is hetzelfde als een sterke ‘why’.", false, "Visie = toekomstbeeld; why = bestaansreden (eerder missie)."],
+      ["Een sterke visie is hetzelfde als een sterke ‘why’.", false, "Visie = toekomstbeeld (‘waarin geloven we?’); why = ‘wat is jouw missie?’ (slide 23): het why hoort bij de missie."],
       ["De golden circle is een model dat op een slimme manier inzichten verschaft in het doelpubliek van de organisatie.", false, "Het gaat over identiteit en communicatie vanuit het doel, niet over een doelgroepanalyse."],
       ["De drie cirkels lees je van buiten naar binnen en in deze volgorde: waarom, hoe, wat.", false, "Van binnen naar buiten."]
     ],
     explain: "Voorbeeldvraag OOI 12, slide 42; antwoorden afgeleid uit OOI 3-4, slides 22–23, 40.", page: "../kaders.html#k-golden-circle" },
   { id: "k-03", ch: "kader", source: "extra", concept: "golden-circle-toepassen", type: "open", weight: 3,
     q: "Pas de Golden Circle toe op een sociaal-werkorganisatie naar keuze. Leg ook uit waarom de volgorde belangrijk is.",
-    model: "De Golden Circle (Sinek) bestaat uit drie concentrische cirkels: <b>why</b> (waarom bestaan we, overtuiging/bestaansreden), <b>how</b> (hoe doen we het, aanpak en waarden) en <b>what</b> (wat bieden we concreet aan). Inspirerende organisaties communiceren en kiezen <b>van binnen naar buiten</b>: vanuit het waarom. Dat enthousiasmeert medewerkers, vrijwilligers en partners en helpt focus houden bij strategische keuzes. Voorbeeld jeugdwerking: why ‘elke jongere heeft recht op een plek waar hij zichzelf kan zijn’; how ‘laagdrempelig, vindplaatsgericht, participatief’; what ‘jeugdhuis, straathoekwerk, huiswerkbegeleiding’.",
-    points: ["why / how / what correct benoemd", "van binnen naar buiten", "why = bestaansreden (missie), niet visie", "waarom: inspireren + focus bij keuzes", "concreet toegepast"],
-    explain: "Bron: OOI 3-4, slide 23.", page: "../kaders.html#k-golden-circle" },
+    model: "De Golden Circle (Sinek) bestaat uit drie concentrische cirkels: <b>why</b> (waarom doen we wat we doen, wat is onze missie: een doel of overtuiging, geen geld verdienen, want dat is een resultaat), <b>how</b> (hoe doen we het: onze sterkten, wat ons onderscheidt) en <b>what</b> (wat doen we: producten en diensten). Inspirerende organisaties communiceren en kiezen <b>van binnen naar buiten</b>: vanuit het waarom. Dat enthousiasmeert medewerkers, vrijwilligers en partners en helpt focus houden bij strategische keuzes. Voorbeeld jeugdwerking: why ‘elke jongere heeft recht op een plek waar hij zichzelf kan zijn’; how ‘laagdrempelig, vindplaatsgericht, participatief’; what ‘jeugdhuis, straathoekwerk, huiswerkbegeleiding’.",
+    points: ["why / how / what correct benoemd", "how = sterkten/onderscheid", "van binnen naar buiten", "why = bestaansreden (missie), niet visie, niet winst", "waarom: inspireren + focus bij keuzes", "concreet toegepast"],
+    explain: "Bron: OOI 3-4, slide 23 (figuur), slide 91.", page: "../kaders.html#k-golden-circle" },
 
   /* 2 SMART */
   { id: "k-04", ch: "kader", source: "extra", concept: "smart-letters", type: "order",
@@ -37,7 +37,7 @@ QBANK.push(
     q: "Welke uitspraken over stakeholdermapping zijn juist? (meerdere antwoorden mogelijk)",
     options: ["Je beoordeelt de invloed van de stakeholder op jouw missie.", "Je beoordeelt de interesse/het belang van de stakeholder bij jouw organisatie.", "Je brengt enkel externe stakeholders in kaart, want medewerkers zijn geen stakeholders.", "Stakeholders met hoge invloed en hoge interesse informeer je grondig en betrek je nauw.", "Stakeholders met lage invloed en lage interesse laat je volledig links liggen."],
     answer: [0, 1, 3],
-    explain: "Assen = invloed en interesse; interne stakeholders tellen ook; laag-laag = regelmatig normaal contact (niet negeren). Bron: OOI 3-4, slides 67–69; OOI HC 03-04 Voorbeelden, p. 4.", page: "../kaders.html#k-stakeholdermapping" },
+    explain: "Assen = invloed (horizontaal) en interesse (verticaal); hoge invloed + lage interesse = peil hun verwachting en voldoe hieraan; interne stakeholders tellen ook; laag-laag = regelmatig normaal contact (niet negeren). Bron: OOI 3-4, slides 67–72 (figuur); OOI HC 03-04 Voorbeelden, p. 4.", page: "../kaders.html#k-stakeholdermapping" },
   { id: "k-07", ch: "kader", source: "extra", concept: "stakeholdermapping-toepassen", type: "open", weight: 3,
     q: "Pas stakeholdermapping toe op een jeugdhuis dat een nieuwe werking voor tienermeisjes wil opstarten.",
     model: "Stakeholdermapping: (1) breng de belangrijkste stakeholders in kaart (intern en extern); (2) beoordeel hun <b>invloed</b> op je missie; (3) beoordeel hun <b>interesse/belang</b> bij je organisatie; (4) plaats ze in een 2×2-matrix en kies per kwadrant een strategie. Bv. hoge invloed + hoge interesse: stedelijke jeugddienst (subsidie) en het bestuur → grondig informeren, nauw samenwerken. Hoge invloed + lage interesse: buren/wijkagent → verwachtingen peilen en eraan voldoen. Lage invloed + hoge interesse: de meisjes en hun ouders, scholen → zoveel mogelijk informeren (en betrekken). Lage invloed + lage interesse: andere jeugdhuizen in de regio → regelmatig normaal contact.",
@@ -248,5 +248,20 @@ QBANK.push(
     q: "Werk het businessmodel van een sociaal restaurant uit met het business model canvas. Welke bouwsteen ontbreekt voor een sociale onderneming?",
     model: "Het business model canvas (Osterwalder) beschrijft in 9 bouwstenen hoe een organisatie waarde creëert, levert en vangt. <b>Klantsegmenten</b>: buurtbewoners met laag inkomen en betalende werknemers uit de buurt. <b>Waardepropositie</b>: gezonde maaltijd aan sociaal tarief en een plek om elkaar te ontmoeten. <b>Kanalen</b>: doorverwijzing OCMW/CAW, sociale media. <b>Klantrelaties</b>: persoonlijk, vaste gezichten. <b>Inkomstenstromen</b>: maaltijdverkoop (gedifferentieerd tarief), subsidie. <b>Kernmiddelen</b>: keuken, koks, vrijwilligers. <b>Kernactiviteiten</b>: koken, bedienen, werkervaring bieden. <b>Kernpartners</b>: voedselbank, maatwerkbedrijf, OCMW. <b>Kostenstructuur</b>: personeel, voeding, huur. Voor een sociale onderneming ontbreekt een expliciet vak voor <b>maatschappelijke impact</b> (aan te vullen via een theory of change). Een business model template schrijft dit verder uit als sjabloon.",
     points: ["9 bouwstenen benoemd", "waardepropositie centraal", "correct ingevuld voor de case", "impact ontbreekt / aanvullen met ToC"],
-    explain: "ECTS-tools (OOI 12, slide 37); uitwerking afgeleid, geen lesopname; verband OOI 3-4, slides 76–84 en OOI 6, slide 32.", page: "../kaders.html#k-business-model-canvas" }
+    explain: "ECTS-tools (OOI 12, slide 37); uitwerking afgeleid, geen lesopname; verband OOI 3-4, slides 76–84 en OOI 6, slide 32.", page: "../kaders.html#k-business-model-canvas" },
+
+  /* extra: van de slide */
+  { id: "k-f01", ch: "kader", source: "extra", concept: "golden-circle-slide", type: "tfset",
+    q: "Golden Circle volgens de figuur op slide 23. Beoordeel elke stelling als juist of fout.",
+    statements: [
+      ["Het how gaat over je sterkten: wat jou onderscheidt van anderen.", true, "Slide 23: ‘Hoe doe je het? Wat zijn je sterkten?’"],
+      ["Een goed why is ‘winst maken om te kunnen groeien’.", false, "Geld verdienen is een resultaat, geen why; het why is een doel, zaak of overtuiging."],
+      ["De vraag ‘waarin geloven we?’ hoort in de piramide bij de visie, het why bij de missie.", true, "Slides 20, 23, 61, 91."],
+      ["Het what zijn de producten en diensten van de organisatie.", true, "Slide 23: ‘Wat doe je?’"]
+    ],
+    explain: "Bron: OOI 3-4, slide 23 (figuur), slides 20, 61, 91.", page: "../kaders.html#k-golden-circle" },
+  { id: "k-f02", ch: "kader", source: "extra", concept: "tgi-zijden", type: "match",
+    q: "TGI-figuur (OOI 5, slide 23): koppel elke zijde van de driehoek aan haar naam.",
+    pairs: [["Ik – Het", "individuele taakstelling"], ["Wij – Het", "collectieve taakstelling"], ["Ik – Wij", "onderlinge verhoudingen"]],
+    explain: "Bron: OOI 5, slide 23 (figuur).", page: "../kaders.html#k-tgi" }
 );
