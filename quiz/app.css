@@ -27,3 +27,4 @@ input.blank { font: inherit; width: 9em; padding: 2px 6px; border-radius: 6px; b
 textarea { width: 100%; font: inherit; padding: 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); color: var(--fg); }
 label.pt { display: flex; gap: 6px; align-items: flex-start; margin-top: 6px; }
 label.pt input { margin-top: .35em; }
+button:disabled { opacity: .5; cursor: default; }
