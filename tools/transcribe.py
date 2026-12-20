@@ -17,6 +17,19 @@ except ImportError:
     pass
 
 from faster_whisper import WhisperModel
+import av, numpy as np
+
+def decode(path, sr=16000):
+    """Decode to 16 kHz mono float32 (faster-whisper's own decoder breaks on PyAV >= 15)."""
+    chunks = []
+    with av.open(path) as c:
+        res = av.AudioResampler(format="s16", layout="mono", rate=sr)
+        for frame in c.decode(audio=0):
+            for f in res.resample(frame):
+                chunks.append(f.to_ndarray().reshape(-1))
+        for f in res.resample(None):
+            chunks.append(f.to_ndarray().reshape(-1))
+    return np.concatenate(chunks).astype(np.float32) / 32768.0
 
 audio_dir, out_dir = sys.argv[1], sys.argv[2]
 os.makedirs(out_dir, exist_ok=True)
@@ -40,7 +53,7 @@ for f in files:
         print("skip", name, flush=True)
         continue
     t0 = time.time()
-    segs, info = model.transcribe(f, language="nl", vad_filter=True, beam_size=5,
+    segs, info = model.transcribe(decode(f), language="nl", vad_filter=True, beam_size=5,
                                   initial_prompt="Hoorcollege Organiseren, Ondernemen en Innoveren, sociaal werk, UCLL. Examen, examenvraag, vzw, OGSM, theory of change, effectuation.")
     tmp = out + ".part"
     with open(tmp, "w", encoding="utf-8") as fh:
