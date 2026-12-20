@@ -90,7 +90,7 @@
     ]));
 
     box.appendChild(el('h3', { text: 'Soort vragen' }));
-    var types = [['all', 'Alles'], ['open', 'Enkel open vragen'], ['closed', 'Enkel meerkeuze / juist-fout'], ['sample', 'Enkel voorbeeldexamenvragen']];
+    var types = [['all', 'Alles'], ['open', 'Enkel open vragen'], ['closed', 'Enkel meerkeuze / juist-fout'], ['sample', 'Enkel voorbeeldexamenvragen'], ['audio', 'Enkel wat de docent in de les zei']];
     var tsel = el('select', { onchange: function () { cfg.types = tsel.value; save(); counts(); } });
     types.forEach(function (t) { var o = el('option', { value: t[0], text: t[1] }); if (cfg.types === t[0]) o.selected = true; tsel.appendChild(o); });
     box.appendChild(tsel);
@@ -138,6 +138,7 @@
       if (cfg.types === 'open' && q.type !== 'open') return false;
       if (cfg.types === 'closed' && q.type === 'open') return false;
       if (cfg.types === 'sample' && q.source !== 'sample') return false;
+      if (cfg.types === 'audio' && q.source !== 'audio') return false;
       var s = st.stats[q.id];
       if (cfg.mode === 'mistakes') return s && s.wrong > 0 && s.streak === 0;
       if (cfg.mode === 'starred') return !!st.starred[q.id];
