@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OOI – studiesite</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<main>
+<h1>Organiseren, Ondernemen &amp; Innoveren</h1>
+<p class="lede">Studiesite voor OOI (MBW01C, UCLL, sociaal werk jaar 3). Examen: <b>zaterdag 9 januari 2027, 09u00–11u30</b> · <span id="countdown"></span></p>
+
+<div class="cards">
+  <a class="card" href="quiz/index.html"><b>▶ Quiz-trainer</b><span>Open vragen met modelantwoord, meerkeuze, juist/fout. Onthoudt je fouten.</span></a>
+  <a class="card" href="begrippen.html"><b>Begrippenlijst</b><span>Alle sleutelbegrippen van het examen, met de verschillen tussen begrippen.</span></a>
+  <a class="card" href="kaders.html"><b>Handelingskaders</b><span>De 14 kaders en modellen: wat, stappen, wanneer, voorbeeld.</span></a>
+  <a class="card" href="examen.html"><b>Exameninfo</b><span>Vorm, voorbereiding en de voorbeeldvragen met uitgewerkte antwoorden.</span></a>
+</div>
+
+<h2>Lessen</h2>
+<table>
+  <tr><th>Les</th><th>Onderwerp</th></tr>
+  <tr><td><a href="les/les1.html">1</a></td><td>Wat is een organisatie – ondernemen – innoveren</td></tr>
+  <tr><td><a href="les/les2.html">2</a></td><td>Soorten organisaties</td></tr>
+  <tr><td><a href="les/les3-4.html">3-4</a></td><td>Organisatieontwikkeling &amp; strategie</td></tr>
+  <tr><td><a href="les/les5.html">5</a></td><td>Organisatieontwikkeling</td></tr>
+  <tr><td><a href="les/les6.html">6</a></td><td>Sociaal ondernemen</td></tr>
+  <tr><td><a href="les/les7.html">7</a></td><td>Sociaal ondernemen 2: donuteconomie, businessplan op 1 A4</td></tr>
+  <tr><td><a href="les/les8.html">8</a></td><td>Impact, theory of change, design thinking</td></tr>
+  <tr><td><a href="les/les9.html">9</a></td><td>Complexiteit en samenwerking</td></tr>
+  <tr><td><a href="les/gast.html">Gast</a></td><td>Gastcollege systeemfouten</td></tr>
+  <tr><td><a href="les/les11.html">11</a></td><td>Werken in een vzw, werken met vrijwilligers</td></tr>
+  <tr><td><a href="les/les12.html">12</a></td><td>Sociale innovatie</td></tr>
+</table>
+<p class="src">Gebaseerd op de lesslides, sprekersnotities en lesopnames. Antwoorden die niet letterlijk op de slides staan, zijn afgeleid — controleer bij twijfel de slides.</p>
+</main>
+<script>
+(function () {
+  var d = Math.ceil((new Date('2027-01-09T09:00:00') - new Date()) / 864e5);
+  document.getElementById('countdown').textContent = d > 0 ? 'nog ' + d + ' dagen' : (d === 0 ? 'vandaag!' : '');
+})();
+</script>
+</body>
+</html>

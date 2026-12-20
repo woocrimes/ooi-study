@@ -1,0 +1,8 @@
+# lecture transcripts stay local (lecturer's spoken words, may contain student names)
+transcripts/
+__pycache__/
+
+# full source texts stay local (course material, book chapter, reader)
+notes/slides/
+notes/docs/
+notes/ooi12_slides.md

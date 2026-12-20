@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OOI quiz-trainer</title>
+<link rel="stylesheet" href="app.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<div id="banner" class="banner" hidden></div>
+<main id="app"><p>Vragen laden…</p></main>
+<script>
+  window.QBANK = window.QBANK || [];
+  window.QERRORS = [];
+  window.addEventListener('error', function (e) {
+    var f = (e && e.filename) || '';
+    if (f.indexOf('/data/') >= 0) window.QERRORS.push(f.split('/').pop() + ': ' + (e.message || 'script error'));
+  });
+</script>
+<script src="data/lessons.js"></script>
+<script src="data/sample.js"></script>
+<script src="data/les1.js"></script>
+<script src="data/les2.js"></script>
+<script src="data/les3-4.js"></script>
+<script src="data/les5.js"></script>
+<script src="data/les6.js"></script>
+<script src="data/les7.js"></script>
+<script src="data/les8.js"></script>
+<script src="data/les9.js"></script>
+<script src="data/gast.js"></script>
+<script src="data/les11.js"></script>
+<script src="data/les12.js"></script>
+<script src="data/begrippen.js"></script>
+<script src="data/kaders.js"></script>
+<script src="data/audio.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+@import url("../assets/style.css");
+.banner { background: var(--warn-bg); border-bottom: 1px solid var(--warn-border); padding: 8px 16px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { border: 1px solid var(--line); border-radius: 99px; padding: 4px 12px; background: var(--bg); font-size: .92em; cursor: pointer; }
+.chip small { color: var(--muted); }
+select { font: inherit; padding: 6px 8px; border-radius: 8px; border: 1px solid var(--line); background: var(--bg); color: var(--fg); max-width: 100%; }
+.qtext { font-size: 1.08em; margin: .6em 0 1em; }
+.opts { display: flex; flex-direction: column; gap: 8px; }
+.opts.tfrow { flex-direction: row; }
+.opt { text-align: left; padding: 10px 14px; border-radius: 10px; border: 1px solid var(--line); background: var(--panel); color: var(--fg); display: block; font: inherit; cursor: pointer; }
+label.opt { display: flex; gap: 6px; align-items: flex-start; }
+label.opt input { margin-top: .35em; }
+.right { background: var(--ok-bg) !important; border-color: var(--ok-border) !important; }
+.wrong { background: var(--warn-bg) !important; border-color: var(--warn-border) !important; }
+.missed { border: 2px dashed var(--ok-border) !important; }
+.okbox, .box.ok { background: var(--ok-bg); border-color: var(--ok-border); }
+table.tfset { display: table; }
+table.tfset td { vertical-align: middle; }
+table.tfset td.mark { font-size: .85em; color: var(--muted); }
+.matchrow { border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; margin-bottom: 8px; background: var(--panel); }
+.matchrow .ml { margin-bottom: 4px; }
+.matchrow select { width: 100%; }
+.correction { color: var(--muted); font-size: .9em; margin-top: 4px; }
+.orderlist li { margin-bottom: 6px; }
+.orderlist li button { padding: 2px 10px; margin-left: 6px; }
+input.blank { font: inherit; width: 9em; padding: 2px 6px; border-radius: 6px; border: 1px solid var(--line); background: var(--bg); color: var(--fg); }
+textarea { width: 100%; font: inherit; padding: 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); color: var(--fg); }
+label.pt { display: flex; gap: 6px; align-items: flex-start; margin-top: 6px; }
+label.pt input { margin-top: .35em; }
