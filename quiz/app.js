@@ -43,7 +43,12 @@
     if (ok) { s.right++; s.streak++; } else { s.wrong++; s.streak = 0; }
     save();
   }
-  function lessonOrder() { return Object.keys(LESSONS); }
+  // explicit order: JS puts integer-like keys ("1","2","5") before others ("3-4","gast") in Object.keys
+  var ORDER = ["1", "2", "3-4", "5", "6", "7", "8", "9", "gast", "11", "12", "begrip", "kader"];
+  function lessonOrder() {
+    return ORDER.filter(function (k) { return k in LESSONS; })
+      .concat(Object.keys(LESSONS).filter(function (k) { return ORDER.indexOf(k) < 0; }));
+  }
 
   /* ---------- start screen ---------- */
   function home() {
@@ -51,6 +56,11 @@
     app.innerHTML = '';
     var cfg = st.cfg;
     cfg.lessons = cfg.lessons || lessonOrder();
+    cfg.known = cfg.known || cfg.lessons.slice();
+    lessonOrder().forEach(function (k) {           // lesson groups added later start selected
+      if (cfg.known.indexOf(k) < 0) { cfg.known.push(k); if (cfg.lessons.indexOf(k) < 0) cfg.lessons.push(k); }
+    });
+    save();
     cfg.mode = cfg.mode || 'smart';
     cfg.types = cfg.types || 'all';
     app.appendChild(el('nav', { class: 'top' }, [el('a', { href: '../index.html', text: '← Home' }), el('span', { class: 'sp' }), el('span', { class: 'src', text: Q.length + ' vragen' })]));
