@@ -11,7 +11,7 @@ QBANK.push(
     q: "Wat is het verschil tussen een systeemfout en een individuele fout? Illustreer met een casus uit het gastcollege.",
     model: "Een <b>systeemfout</b> zit niet in één persoon maar in <b>hoe regels, organisaties en tijdslogica’s op elkaar aansluiten</b>; ze is vaak niet gekozen maar <b>gegroeid</b>, is <b>terugkerend</b> en treft een groep (vooral kwetsbare mensen). Een <b>individuele fout</b> is een vergissing van een persoon die <b>eenmalig</b> is en rechtgezet kan worden zonder de structuur te veranderen. Vb. systeemfout: dienst A vraagt een attest van dienst B, maar B geeft dat attest alleen aan wie de tussenkomst van A al kreeg (niemand doet iets fout, de regels sluiten niet aan). Vb. individuele fout: een ambtenaar stuurt een brief naar het verkeerde adres, na een week is het rechtgezet.",
     points: ["systeemfout: in de aansluiting tussen delen / structuur", "gegroeid, niet gewild; terugkerend; treft groep", "individuele fout: eenmalig, bij één persoon, snel te herstellen", "correct voorbeeld van elk"],
-    explain: "Bron: Gastcollege systeemfouten, p. 10–14 (toepassing op de casussen is eigen uitwerking).", page: "../les/gast.html#s2" },
+    explain: "Bron: Gastcollege systeemfouten, p. 10–14; uit de les (HC 10A): casus 1 en 2 zijn systeemfouten, casus 3 (de brief) is ‘gewoon een vergissing’.", page: "../les/gast.html#s2" },
 
   { id: "gast-03", ch: "gast", source: "extra", concept: "casussen-systeemfout", type: "tfset",
     q: "Beoordeel elke stelling als juist of fout.",
@@ -66,7 +66,7 @@ QBANK.push(
     q: "Op welke drie manieren (stappen) politiseer je een systeemfout? Wat is het risico?",
     model: "1) <b>Registreren</b>: terugkerende fouten noteren – wat, wanneer, wie getroffen. 2) <b>Benoemen</b>: het voorstellen als een <b>structureel probleem</b>, niet als fout van één medewerker. 3) <b>Voorleggen</b>: het brengen naar <b>wie het kan veranderen</b>, met <b>patroon én casus</b>. Risico: de ruimte is smal – in het onderzoek werd een begeleider teruggefloten; politiseren vraagt <b>steun van je team</b>.",
     points: ["registreren (wat, wanneer, wie)", "benoemen als structureel probleem", "voorleggen aan wie het kan veranderen, met patroon en casus", "risico: smalle ruimte, steun van team nodig"],
-    explain: "Bron: Gastcollege systeemfouten, p. 31. Afgeleid: de begrippenlijst spreekt van ‘3 manieren van politiseren’; in het gastcollege zijn dat deze drie stappen.", page: "../les/gast.html#s8" },
+    explain: "Bron: Gastcollege systeemfouten, p. 31; uit de les (HC 10B). Let op: de begrippenlijst spreekt van ‘3 manieren van politiseren’; de gastspreker gebruikte die woorden niet – de meest waarschijnlijke lezing is deze drie stappen.", page: "../les/gast.html#s8" },
 
   { id: "gast-10", ch: "gast", source: "extra", concept: "intrapreneurship-strategieen", type: "multi",
     q: "Welke handelingsstrategieën van intrapreneurs vond de spreker in de interviews bij Velo vzw Leuven? (meerdere antwoorden mogelijk)",
@@ -121,7 +121,113 @@ QBANK.push(
 
   { id: "gast-18", ch: "gast", source: "extra", concept: "systeemfout-toepassing", type: "open", weight: 3,
     q: "Bespreek het verhaal van ‘het dorp’: waar ontstaan systeemfouten en wat zou je als sociaal werker doen?",
-    model: "Elke beslissing is op zich redelijk, maar samen bouwen ze drempels op (eigen analyse): de uitkering hangt af van <b>één poortwachter</b> (de enige dokter, op een berg); controles om de drie maanden uit angst voor misbruik verhogen de last; als één schakel een fout maakt (dossier niet doorgestuurd) verliest iemand zijn inkomen <b>zonder vangnet</b>; de <b>digitalisering</b> maakt huisbezoeken onmogelijk en sluit wie fysiek niet mobiel is uit. Niemand wilde dit; het is gegroeid. Als sociaal werker: eerst <b>zien</b> (structuur erachter lezen), dan niet alleen <b>opvangen</b> (cliënt helpen), maar ook <b>aanpakken</b> (werkwijze aanpassen) en <b>politiseren</b>: gevallen registreren, als structureel probleem benoemen en voorleggen aan het parlement (wie het kan veranderen), met patroon en casus.",
-    points: ["drempels: één poortwachter, controlelogica, geen vangnet, digitalisering", "gegroeid, niet gewild", "zien – opvangen – aanpakken – politiseren", "voorleggen aan wie het kan veranderen"],
-    explain: "Bron: Gastcollege systeemfouten, p. 3–9, 19–21, 30–31. Analyse van het dorp is een eigen uitwerking (het college geeft geen modelantwoord).", page: "../les/gast.html#s2" }
+    model: "De gastspreker vraagt: <b>wie heeft het meeste last van de laatste regel?</b> De verlamde inwoner, die door de digitalisering nu <b>elke drie maanden de berg op</b> moet naar de dokter – net een van de mensen voor wie men regels begon te maken. Elke stap (uitkering, één doktersbezoek als voorwaarde, meer mensen erkennen, controle tegen misbruik, digitaliseren om liggende dossiers te vermijden) was op zich <b>logisch</b>, maar ‘op het einde krijg je iets dat niet zo goed werkt als wat je bedoeld had in het begin’. Niemand wilde dit; het is gegroeid. (Het ene liggende dossier zelf is een simpel probleem: doorsturen.) Als sociaal werker: <b>stap 1 = bij de andere getroffenen gaan horen of zij hetzelfde probleem hebben</b>, zodat je meerdere mensen/dossiers vertegenwoordigt; dan naar je leidinggevende om te tonen dat er iets moet gebeuren (registreren – benoemen als structureel probleem, niet ‘de dokter wil niet’ – voorleggen). Enkel opvangen (bv. vrijwilligers die mensen naar de dokter rijden) helpt, maar verhelpt de fout niet. Als beleidsadviseur: lift, dokter laten langskomen, controle om de zes maanden, of blijvend toekennen als de beperking niet zal verdwijnen.",
+    points: ["laatste regel treft de verlamde inwoner (elke 3 maanden de berg op)", "elke regel op zich logisch; resultaat benadeelt de doelgroep; gegroeid, niet gewild", "stap 1: andere getroffenen bevragen, dan voorleggen aan leidinggevende", "enkel opvangen verhelpt de fout niet", "advies aan dorpsraad: procedure aanpassen / blijvend toekennen"],
+    explain: "Bron: Gastcollege systeemfouten, p. 3–9, 20–21; uit de les (HC 10A, ±09:53 en ±40:50–47:38).", page: "../les/gast.html#s2" },
+
+  { id: "gast-a01", ch: "gast", source: "audio", concept: "casussen-systeemfout", type: "tfset",
+    q: "Beoordeel elke stelling over de antwoorden die de gastspreker gaf bij de drie casussen.",
+    statements: [
+      ["Bij casus 1 (het attest) is dienst B schuldig, omdat die het attest weigert.", false, "Noch A noch B is schuldig: ‘het probleem zit op de naad’, in de samenwerking tussen de diensten."],
+      ["Bij casus 1 zou iemand met overzicht de laatste regel kunnen schrappen of dienst A de tussenkomst meteen laten toekennen.", true, "Dat waren de twee oplossingen die de gastspreker noemde."],
+      ["Bij casus 2 (het adres) is het eigenlijk niemands schuld, maar de vraag is waarom het systeem zo moet zijn.", true, "Letterlijk de redenering van de gastspreker; daarom is het een systeemfout."],
+      ["Casus 3 (de brief) is een systeemfout omdat de burger een week moet wachten.", false, "Geen systeemfout: ‘gewoon een vergissing die wij allemaal wel eens maken’ en die snel rechtgezet wordt."]
+    ],
+    explain: "Uit de les (HC 10A, ±13:06–16:40).", page: "../les/gast.html#s2" },
+
+  { id: "gast-a02", ch: "gast", source: "audio", concept: "vormen-institutionele-drempels", type: "open", weight: 3,
+    q: "Institutionele drempels kunnen veel vormen aannemen. Noem de zes vormen die de gastspreker gaf en geef bij twee ervan een voorbeeld.",
+    model: "1) <b>Complexe administratieve procedures</b> (vb. huurwaarborg: het OCMW geeft die pas nadat een andere instelling geweigerd heeft; intussen betaalt de cliënt twee maanden huur zonder sleutel); 2) <b>onduidelijke regelgeving</b> (vb. beperking van de werkloosheid in de tijd: RVA en VDAB konden niet zeggen of je na je studie nog een uitkering krijgt); 3) <b>lange doorlooptijden</b> (vb. drie maanden wachten op een afspraak bij de vakbond); 4) <b>beperkte informatiedoorstroming tussen organisaties</b> (vb. casus het attest); 5) <b>verschillen in werkwijze tussen instellingen</b> (vb. VDAB werkt anders dan een vzw rond arbeid); 6) <b>beperkte beleidsruimte om maatwerk toe te passen</b> (vb. veel regels rond individueel/collectief maatwerk, waardoor je cliënten niet kan bieden wat ze nodig hebben).",
+    points: ["complexe administratieve procedures", "onduidelijke regelgeving", "lange doorlooptijden", "beperkte informatiedoorstroming tussen organisaties", "verschillen in werkwijze tussen instellingen", "beperkte beleidsruimte voor maatwerk", "twee correcte voorbeelden"],
+    explain: "Uit de les (HC 10A, ±35:25–39:17); niet in de slidetekst.", page: "../les/gast.html#vormen" },
+
+  { id: "gast-a03", ch: "gast", source: "audio", concept: "vormen-institutionele-drempels", type: "match",
+    q: "Koppel elk voorbeeld uit de les aan de vorm van institutionele drempel.",
+    pairs: [
+      ["Het OCMW geeft een huurwaarborg pas nadat een andere instelling eerst geweigerd heeft", "Complexe administratieve procedures"],
+      ["RVA en VDAB kunnen niet zeggen of je na je studie nog een uitkering krijgt", "Onduidelijke regelgeving"],
+      ["Drie maanden wachten op een afspraak bij de vakbond", "Lange doorlooptijden"],
+      ["Organisaties staan niet meer met elkaar in contact en bedenken apart regels", "Beperkte informatiedoorstroming tussen organisaties"],
+      ["Veel regels en richtlijnen rond maatwerk, waardoor je de cliënt niet kan bieden wat nodig is", "Beperkte beleidsruimte om maatwerk toe te passen"]
+    ],
+    explain: "Uit de les (HC 10A, ±35:25–39:17).", page: "../les/gast.html#vormen" },
+
+  { id: "gast-a04", ch: "gast", source: "audio", concept: "systeemfout-vs-individuele-fout", type: "mc",
+    q: "Een student stelt: ‘Een systeemfout is uiteindelijk een menselijke fout.’ Wat antwoordde de gastspreker?",
+    options: [
+      "Dat is het net niet: een systeemfout zit in de structuren, vandaar ‘institutionele’ drempel.",
+      "Klopt: elke regel werd ooit door een mens gemaakt, dus is elke systeemfout een menselijke fout.",
+      "Klopt, maar alleen als de fout niet binnen een week rechtgezet wordt.",
+      "Dat hangt af van het Cynefin-domein waarin het probleem zich bevindt."
+    ],
+    answer: 0,
+    explain: "‘Dat is het net niet.’ Mensen hebben er wel mee te maken (ooit maakte iemand een regel die ‘verwatert’), maar het is geen ‘ik doe iets fout en morgen is het in orde’. Uit de les (HC 10A, ±39:27).", page: "../les/gast.html#s3" },
+
+  { id: "gast-a05", ch: "gast", source: "audio", concept: "dorp-handelen", type: "open", weight: 2,
+    q: "Terug naar het dorp: wat is volgens de gastspreker je eerste stap als sociaal werker, en waarom volstaat het niet om alleen vrijwilligers in te zetten die mensen naar de dokter rijden?",
+    model: "<b>Stap 1</b>: bij de andere getroffenen gaan horen of zij hetzelfde probleem hebben. Hebben er nog twee hetzelfde probleem, dan vertegenwoordig je al drie mensen en kan je drie dossiers tonen; daarmee ga je naar je leidinggevende om te tonen ‘dit is een issue waar we iets aan moeten doen’. Een shuttle met vrijwilligers helpt de cliënt, maar als je <b>alleen</b> dat doet, ben je de helft van je tijd bezig de fout op te vangen (organiseren, vrijwilligers opvolgen) zonder dat ze structureel opgelost is: sociaal werkers ‘zijn fouten van het systeem aan het oplossen zonder ze te verhelpen. Ze blijven bestaan.’",
+    points: ["andere getroffenen bevragen → meerdere dossiers", "naar leidinggevende / wie het kan veranderen", "shuttle = opvangen: helpt cliënt", "maar verhelpt de fout niet; ze blijft bestaan"],
+    explain: "Uit de les (HC 10A, ±40:50–46:24).", page: "../les/gast.html#dorp-terug" },
+
+  { id: "gast-a06", ch: "gast", source: "audio", concept: "cynefin-systeemfout", type: "match",
+    q: "Koppel elk voorbeeld van de gastspreker aan het juiste Cynefin-domein.",
+    pairs: [
+      ["Iemand zonder inkomen heeft recht op leefloon → de aanvraag indienen", "Simpel"],
+      ["Een cliënt met veel schulden waarvan duidelijk is hoe ze ontstaan zijn → schuldbemiddeling", "Ingewikkeld"],
+      ["Een gezin met schulden, een drugsprobleem en een vermoeden van geweld: wat eerst aanpakken?", "Complex"],
+      ["Een cliënt kan vanavond niet terug naar huis → nu oplossen, niet binnen twee weken", "Chaotisch"]
+    ],
+    explain: "Uit de les (HC 10B, ±02:50–06:12). Ook complex: wanneer meerdere organisaties (VDAB, RVA, OCMW …) nodig zijn.", page: "../les/gast.html#s5" },
+
+  { id: "gast-a07", ch: "gast", source: "audio", concept: "keten-van-drempels", type: "open", weight: 2,
+    q: "Leg de ‘keten van drempels’ (figuur 11, van systeem naar impact) uit: welk effect heeft een systeemfout op de organisatie, de cliënt en de begeleiding?",
+    model: "<b>Organisatie</b>: verhoogde werkdruk en <b>rolvervaging</b> – ‘taken buiten je mandaat nemen wordt de norm’ (vb. begeleiders bij Velo schreven zelf indiceringsformulieren die het OCMW moet schrijven en werden teruggefloten); vraag naar je discretionaire ruimte: moet je ook jurist, psycholoog, cv-schrijver zijn? <b>Cliënt</b>: vooral stress, onzekerheid en uitval. <b>Begeleiding</b>: begeleiders vangen drempels op en zijn creatief, innovatief en flexibel, maar moeten vooral <b>escaleren, doorverwijzen, kaderen en signaleren</b>. Ideaal is de drempel bij het systeem aan te pakken; als alle inspanningen op organisatieniveau gebeuren, ‘doen we dubbel werk en geraakt dit nooit opgelost’.",
+    points: ["organisatie: werkdruk, rolvervaging, taken buiten mandaat", "cliënt: stress, onzekerheid, uitval", "begeleiding: escaleren, doorverwijzen, kaderen, signaleren", "ideaal: aanpakken bij het systeem"],
+    explain: "Uit de les (HC 10B, ±09:56–14:04); Gastcollege systeemfouten, p. 27.", page: "../les/gast.html#keten" },
+
+  { id: "gast-a08", ch: "gast", source: "audio", concept: "spectrum-intrapreneurship", type: "tfset",
+    q: "Beoordeel elke stelling over het spectrum opvangen – aanpakken – signaleren/politiseren zoals de gastspreker het uitlegde.",
+    statements: [
+      ["Opvangen is zinvol bij een eenmalig probleem, bv. complexe wetgeving die toevallig voor één persoon geldt.", true, "Opvangen = in stilte voor één persoon oplossen; zinvol bij een eenmalig probleem."],
+      ["Een proefmaand bij Velo, zodat men pas inschrijft wie zal blijven, is een voorbeeld van aanpakken.", true, "De werkwijze wordt aangepast zodat de fout niet terugkomt."],
+      ["Aanpakken kan je volledig alleen, zonder dat je organisatie het weet.", false, "Aanpakken vraagt overleg: je mag niet anders werken dan je collega’s zonder dat je baas het weet."],
+      ["Signaleren/politiseren kan je helemaal niet alleen.", true, "Je hebt gelijkgezinden nodig en uiteindelijk mensen in een positie om te veranderen."],
+      ["Wie op een half jaar vijftig keer dezelfde fout bijhoudt, versterkt zijn dossier om te politiseren.", true, "Zo toon je aan dat het geen alleenstaand geval is."]
+    ],
+    explain: "Uit de les (HC 10B, ±18:44–22:13).", page: "../les/gast.html#s7" },
+
+  { id: "gast-a09", ch: "gast", source: "audio", concept: "paradox-opvangen", type: "mc",
+    q: "Welke uitspraak vat volgens de gastspreker de paradox het best samen?",
+    options: [
+      "‘Je helpt de cliënt, maar je houdt het probleem in stand doordat je het oplost.’",
+      "‘Je kan niet melden wat je niet ziet.’",
+      "‘Recht is niet rechtvaardig.’",
+      "‘Eendracht maakt macht.’"
+    ],
+    answer: 0,
+    explain: "Het systeem blijft in stand omdat er mensen zijn die alles proberen op te lossen – ‘in onze sector vaak wij’. De andere uitspraken komen ook uit het gastcollege, maar gaan over zien, regels en samenwerken. Uit de les (HC 10B, ±17:39).", page: "../les/gast.html#s6" },
+
+  { id: "gast-a10", ch: "gast", source: "audio", concept: "harm-reduction", type: "open", weight: 2,
+    q: "Wat bedoelde de gastspreker met ‘harm reduction op het systeem’? Geef het voorbeeld uit de les.",
+    model: "Als je voor een cliënt iets kan doen waardoor de <b>impact van de fout minder erg</b> is, pas je harm reduction toe – maar <b>de fout is er nog</b>. Vb.: bij een beslissing die op zich laat wachten toch eens bellen: ‘kan je niet al een akkoord geven? Mag ik hem al doorsturen? Mag ik het al in orde beginnen brengen?’",
+    points: ["impact van de fout verminderen voor de cliënt", "de fout zelf blijft bestaan", "voorbeeld: bellen om al een akkoord te krijgen"],
+    explain: "Uit de les (HC 10B, ±23:51).", page: "../les/gast.html#s8" },
+
+  { id: "gast-a11", ch: "gast", source: "audio", concept: "ziel-van-de-stiel", type: "multi",
+    q: "Welke uitspraken gebruikte de gastspreker als antwoord vanuit ‘de ziel van de stiel’? (meerdere antwoorden mogelijk)",
+    options: [
+      "Recht is niet rechtvaardig.",
+      "Ik heb als sociaal werker een mandaat van mijn cliënt.",
+      "Eendracht maakt macht – l’union fait la force.",
+      "De regels zijn de regels.",
+      "Het systeem is wat het is."
+    ],
+    answer: [0, 1, 2],
+    explain: "‘De regels zijn de regels’ en ‘het systeem is wat het is’ zijn net de zinnen die je tegenhouden (door sociaal werkers zelf gezegd). Uit de les (HC 10B, ±24:30–33:45).", page: "../les/gast.html#s9" },
+
+  { id: "gast-a12", ch: "gast", source: "audio", concept: "micro-meso-macro", type: "open", weight: 2,
+    q: "Welke negatieve last draagt elk niveau (micro, meso, macro) bij een systeemfout volgens de gastspreker, en wat is de rol van de intrapreneur?",
+    model: "<b>Micro</b> (waar je het probleem voelt): de cliënt voelt stress, verliest structuur, valt uit. <b>Meso</b> (team/organisatie, waar je er iets mee kan doen): het team neemt taken over, meer werk, kernactiviteiten komen in het gedrang (‘als ik een systeemfout aan het opvangen ben, zie ik misschien niet dat jij vandaag iets nodig had’). <b>Macro</b>: trage procedures door te weinig capaciteit en afstemming tussen diensten. Wie enkel op micro of meso iets doet, laat het probleem bestaan, ‘want het probleem zit in de structuur’. De <b>intrapreneur</b> werkt op mesoniveau en zorgt dat het signaal (het politiseren) naar het macroniveau gaat.",
+    points: ["micro: stress, structuurverlies, uitval", "meso: team neemt taken over, kernwerk in gedrang", "macro: trage procedures, te weinig capaciteit/afstemming", "intrapreneur: meso → signaal naar macro"],
+    explain: "Uit de les (HC 10B, ±06:50–09:12).", page: "../les/gast.html#s5" }
 );

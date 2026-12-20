@@ -48,13 +48,13 @@ QBANK.push(
     explain: "Sociale innovatie kan door elke actor gebeuren (burger, vereniging, overheid …), niet enkel door sociale ondernemingen; technologie is pas (sociale) innovatie als ze sociale behoeften beter vervult en wordt toegepast. Bron: OOI 12, slides 17 en 20.", page: "../les/les12.html#s4" },
 
   { id: "l12-08", ch: "12", source: "extra", concept: "tien-types-innovatie", type: "open", weight: 2,
-    q: "Welke tien types innovatie onderscheidt Doblin en in welke drie groepen vallen ze?",
-    model: "<b>Configuratie</b> (hoe je je organisatie vormgeeft): 1) business model/winstmodel, 2) netwerk, 3) structuur, 4) proces. <b>Aanbod</b> (wat je aanbiedt): 5) productprestatie, 6) productsysteem. <b>Ervaring</b> (hoe de klant het beleeft): 7) service, 8) kanaal, 9) merk, 10) klantbetrokkenheid. Volgens Doblin zijn alle grote innovaties een combinatie van deze tien basistypes; enkel op product innoveren levert vaak de laagste return en het minste concurrentievoordeel op.",
-    points: ["configuratie: business model, netwerk, structuur, proces", "aanbod: productprestatie, productsysteem", "ervaring: service, kanaal, merk, klantbetrokkenheid", "grote innovaties = combinatie van types"],
-    explain: "Bron: OOI 12, slides 14–16 (groepering: notities slide 15).", page: "../les/les12.html#s3" },
+    q: "Waarom toonde de docent de tien types innovatie van Doblin? Wat moet je eruit onthouden?",
+    model: "De tien types dienen <b>ter illustratie</b> van wat innovatie allemaal kan zijn; volgens de docent moet je ze (en de voorbeelden) <b>niet van buiten kennen</b>. Wat je eruit onthoudt: innovatie is veel meer dan een nieuw product. De types vallen in drie groepen: <b>configuratie</b> (de organisatie doet langs de binnenkant iets anders, bv. business model, proces), <b>aanbod</b> (de productinnovaties – waar iedereen aan denkt, maar slechts een klein deel) en <b>ervaring</b> van de klant (bv. service, kanaal). Grote innovaties combineren meerdere types; enkel op product innoveren levert vaak het minste op. Vb.: Spotify veranderde niet het product (muziek) maar het businessmodel.",
+    points: ["ter illustratie, niet van buiten te kennen", "innovatie ≠ enkel nieuw product", "drie groepen: configuratie, aanbod, ervaring", "voorbeeld"],
+    explain: "Bron: OOI 12, slides 14–16; uit de les (HC 12A, ±17:53 en ±27:56): ‘Steek uw tijd niet in die tien innovaties van buiten leren.’", page: "../les/les12.html#s3" },
 
   { id: "l12-09", ch: "12", source: "extra", concept: "tien-types-innovatie", type: "match",
-    q: "Koppel elk voorbeeld aan het type innovatie.",
+    q: "Koppel elk voorbeeld aan het type innovatie. (Oefening ter illustratie – volgens de docent moet je de tien types niet van buiten kennen.)",
     pairs: [
       ["Spotify: gratis met reclame of betalend abonnement (freemium)", "Business model (winstmodel)"],
       ["Apple bouwt een ecosysteem van app-ontwikkelaars rond de App Store", "Netwerk"],
@@ -63,18 +63,19 @@ QBANK.push(
       ["Too Good To Go brengt anders verspild voedsel bij consumenten", "Kanaal"],
       ["Patagonia: ‘Don’t buy this jacket’", "Merk"]
     ],
-    explain: "Voorbeelden uit de shownotes (ter illustratie). Bron: OOI 12, notities slide 16.", page: "../les/les12.html#s3" },
+    explain: "Voorbeelden uit de shownotes, ter illustratie – niet van buiten te kennen (docent, HC 12A). Bron: OOI 12, notities slide 16.", page: "../les/les12.html#s3" },
 
   { id: "l12-10", ch: "12", source: "extra", concept: "tien-types-innovatie", type: "tfset",
-    q: "Beoordeel elke stelling als juist of fout.",
+    q: "Beoordeel elke stelling als juist of fout. (De tien types zijn ter illustratie; ken vooral het idee erachter.)",
     statements: [
       ["Service, kanaal, merk en klantbetrokkenheid draaien rond de ervaring van de klant.", true, "Types 7–10 (notities slide 15)."],
       ["Structuurinnovatie hoort bij de groep ‘aanbod’.", false, "Structuur hoort bij configuratie (1–4)."],
       ["Productprestatie-innovatie kan zowel disruptief als incrementeel zijn.", true, "Bv. elektrische wagen (disruptief) vs nieuwe smartphoneversie (incrementeel)."],
       ["Volgens Doblin levert innoveren op het product alleen meestal het meeste concurrentievoordeel op.", false, "Net omgekeerd: vaak de laagste return en het minste concurrentievoordeel."],
-      ["Grote innovaties zijn volgens Doblin een combinatie van de tien basistypes.", true, "Slide 14."]
+      ["Grote innovaties zijn volgens Doblin een combinatie van de tien basistypes.", true, "Slide 14."],
+      ["Volgens de docent moet je de tien types en hun voorbeelden van buiten kennen voor het examen.", false, "‘Die zijn ter illustratie. Je moet die niet van buiten kennen.’ (HC 12A)"]
     ],
-    explain: "Bron: OOI 12, slides 14–16.", page: "../les/les12.html#s3" },
+    explain: "Bron: OOI 12, slides 14–16; uit de les (HC 12A, ±17:53).", page: "../les/les12.html#s3" },
 
   { id: "l12-11", ch: "12", source: "extra", concept: "sociaal-innovator-vs-ondernemer", type: "open", weight: 2,
     q: "Wat is het verschil tussen een sociaal innovator en een sociaal ondernemer?",
@@ -134,5 +135,71 @@ QBANK.push(
       ["Diensten", "Een nieuwe dienst, service of ondersteuning"],
       ["Systemen", "Nieuwe samenwerkingen, samenhang, invloed op elkaar"]
     ],
-    explain: "Bron: OOI 12, notities slide 7 (Bedrijfskunde en ondernemen, Gelders &amp; Cattrysse).", page: "../les/les12.html#s1" }
+    explain: "Bron: OOI 12, notities slide 7 (Bedrijfskunde en ondernemen, Gelders &amp; Cattrysse).", page: "../les/les12.html#s1" },
+
+  { id: "l12-a01", ch: "12", source: "audio", concept: "innovatie-context", type: "open", weight: 2,
+    q: "Is iets nog innovatie als het elders al eens gebeurd is? Leg uit met de uitleg van de docent en een voorbeeld uit sociaal werk.",
+    model: "<b>Ja.</b> Innovatie is ‘iets anders gaan doen’ om je doel beter, sneller of kwaliteitsvoller te bereiken – het bewust doorvoeren van een verandering om een strategie te bereiken. ‘<b>De toepassingscontext maakt wat precies de innovatie is</b>’: het gaat om vernieuwing in <i>jouw</i> context. Vb.: een klein OCMW dat een werkwijze van een grote stad overneemt; of <b>outreachend werken</b>, dat voor de sector niet nieuw is, maar wel innovatief kan zijn voor een klein OCMW dat verdrinkt in loketwerk. Voorwaarde blijft dat het ingevoerd wordt en waarde creëert.",
+    points: ["ja, innovatie is contextgebonden", "‘de toepassingscontext maakt wat de innovatie is’", "innovatie = iets anders doen om je doel beter te bereiken", "passend voorbeeld (bv. OCMW, outreachend werken)"],
+    explain: "Uit de les (HC 12A, ±07:38–10:20).", page: "../les/les12.html#s1" },
+
+  { id: "l12-a02", ch: "12", source: "audio", concept: "uitvinding-vs-innovatie", type: "mc",
+    q: "Een stagiair zegt bij de evaluatie: ‘Ik heb veel ideeën gehad, maar er is niks mee gedaan.’ Waarom is dat volgens de docent geen innovatie?",
+    options: [
+      "Er is geen adoptie en geen waardecreatie: pas als het idee in actie wordt omgezet, collega’s het overnemen en het waarde creëert, is het innovatie.",
+      "Omdat stagiairs per definitie niet kunnen innoveren in een organisatie.",
+      "Omdat de ideeën niet digitaal waren.",
+      "Omdat innovatie altijd volledig nieuw moet zijn voor de hele sector."
+    ],
+    answer: 0,
+    explain: "‘Een idee is geen innovatie.’ ‘Een uitvinding is iets nieuws. Een innovatie is het als iedereen ermee aan de slag is.’ De docent verwacht net dat je op stage innoveert. Uit de les (HC 12A, ±14:50–16:19).", page: "../les/les12.html#s2" },
+
+  { id: "l12-a03", ch: "12", source: "audio", concept: "innovatief-handelen", type: "tfset",
+    q: "Beoordeel elke stelling over wat de docent zei over innovatie.",
+    statements: [
+      ["Ook een vereenvoudiging kan een innovatie zijn.", true, "‘Ook vereenvoudigingen kunnen innovaties zijn.’"],
+      ["Innovatie gaat altijd over grote technologische vooruitgang.", false, "Wordt vaak zo gezien, maar dat hoeft helemaal niet: ‘denk daar niet groot over’."],
+      ["Als stagiair heb je een externe blik die je kan gebruiken door te blijven vragen ‘waarom doe je dat zo?’.", true, "Zo leg je praktijken bloot die je kan innoveren."],
+      ["Je bent innovatief als je de status quo van je praktijk in vraag stelt, ideeën zoekt én in actie gaat.", true, "Probleem → praktijk → oplossing: je stelt het middelste blokje in vraag."],
+      ["Organisaties die getroffen worden door besparingen, hoeven niet te innoveren.", false, "Net wel: ‘verder ontwikkelen om te overleven’ – iets nieuws doen om nieuwe middelen aan te boren."]
+    ],
+    explain: "Uit de les (HC 12A, ±10:20–15:29 en ±35:04).", page: "../les/les12.html#s1" },
+
+  { id: "l12-a04", ch: "12", source: "audio", concept: "sociale-innovatie", type: "open", weight: 2,
+    q: "Volgens het kader van de Sociale Innovatiefabriek zijn er twee intenties bij sociale innovatie. Welke, en welke twee profielen volgen daaruit?",
+    model: "Je wil iets veranderen aan je <b>impact</b>, of aan je <b>verdienmodel</b> – beide zijn sociale innovatie, en het hoeft niet wereldschokkend te zijn of over producten te gaan. Dat kan een win-win zijn tussen non-profitorganisaties met veel focus op impact en profitorganisaties die stilstaan bij duurzaamheid of armoede. Daaruit volgen twee profielen: de <b>sociaal innovator</b> (<i>impact first</i>) en de <b>sociaal ondernemer</b> (<i>profit first</i>).",
+    points: ["intentie 1: impact veranderen", "intentie 2: verdienmodel veranderen", "sociaal innovator = impact first", "sociaal ondernemer = profit first"],
+    explain: "Uit de les (HC 12A, ±29:07–31:26); OOI 12, slides 18–20.", page: "../les/les12.html#s5" },
+
+  { id: "l12-a05", ch: "12", source: "audio", concept: "intrapreneur-vs-coalitiebouwer", type: "mc",
+    q: "Een stagiair in een CAW vraagt zich af: ‘Waarom werken wij niet samen met de bank twee straten verder, die onze financiering kan ondersteunen?’ Welke rol neemt de stagiair hier op?",
+    options: [
+      "Coalitiebouwer: vernieuwing tussen organisaties, met de maatschappelijke vijfhoek als speelveld.",
+      "Intrapreneur: vernieuwing van het eigen product binnen de organisatie.",
+      "Sociaal ondernemer: de stagiair brengt zelf een product op de markt.",
+      "Geen enkele: samenwerken met een bank is geen sociale innovatie."
+    ],
+    answer: 0,
+    explain: "De coalitiebouwer legt verbindingen tussen organisaties – niet enkel sociaal werk met sociaal werk, maar ook met bedrijven, overheid, kennisinstellingen en burgers (de maatschappelijke vijfhoek). Dat verandert het organisatiemodel. Uit de les (HC 12A, ±31:26–35:04).", page: "../les/les12.html#s6" },
+
+  { id: "l12-a06", ch: "12", source: "audio", concept: "subsidies", type: "open", weight: 2,
+    q: "Hoe worden subsidies bepaald, hoeveel vrijheid heeft een organisatie bij het besteden ervan, en wat is de eerste stap als je subsidies zoekt?",
+    model: "Subsidies worden bepaald via <b>reglementen</b>, volgens het principe van <b>openbaarheid van bestuur</b>: om de concurrentie eerlijk te houden, moet elke organisatie kunnen weten wat ze moet doen om de subsidie te krijgen. Een reglement bevat de spelregels: wie in aanmerking komt, voorwaarden/criteria, wat je krijgt (bv. basisbedrag + extra per lid) en wat je ervoor moet doen. De <b>vrijheid</b> bij het besteden is ‘niet zo veel, en eigenlijk minder en minder’: de voorwaarden worden jaar na jaar strenger (bv. minstens 50 activiteiten). <b>Eerste stap</b>: check het <b>beleidsniveau</b> dat bevoegd is (lokaal – Vlaams – federaal – Europees) en vraag je af wat je ambitie en doelstellingen zijn; vergelijk dan de reglementen.",
+    points: ["via reglementen (openbaarheid van bestuur, eerlijke concurrentie)", "reglement = spelregels: wie, voorwaarden, bedrag, tegenprestatie", "weinig en steeds minder vrijheid", "eerste stap: beleidsniveau + eigen ambitie/doelstellingen"],
+    explain: "Uit de les (HC 12B, ±00:36–12:43); OOI 12, slides 26–31.", page: "../les/les12.html#subsidies" },
+
+  { id: "l12-a07", ch: "12", source: "audio", concept: "subsidies", type: "match",
+    q: "Koppel elke organisatie aan het beleidsniveau waar de docent haar voor subsidies naartoe stuurde.",
+    pairs: [
+      ["Een kleine vzw voor ontwikkelingssamenwerking met een klein netwerk in de regio, zonder ambitie om groot te worden", "Lokaal (de stad/gemeente)"],
+      ["Een jeugdbeweging (jeugd = gemeenschapsaangelegenheid)", "Vlaams (departement Cultuur, Jeugd en Media)"],
+      ["Een organisatie die een overzicht per thema en een maandelijkse nieuwsbrief met subsidies wil", "Subsidiedatabank van VLAIO"]
+    ],
+    explain: "Uit de les (HC 12B, ±04:17–11:51).", page: "../les/les12.html#subsidies" },
+
+  { id: "l12-a08", ch: "12", source: "audio", concept: "subsidies", type: "multi",
+    q: "Welke soorten subsidielijnen noemde de docent bij een Vlaams departement? (meerdere antwoorden mogelijk)",
+    options: ["Projectsubsidies", "Experimentele subsidies", "Structurele subsidies (vaste werking)", "Winstsubsidies voor bestuurders", "Persoonlijke subsidies voor vrijwilligers"],
+    answer: [0, 1, 2],
+    explain: "Elk departement heeft subsidielijnen met jaarlijkse deadlines: project-, experimentele en structurele subsidies. Uit de les (HC 12B, ±05:01).", page: "../les/les12.html#subsidies" }
 );
